@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(at 10% 10%,rgb(32, 107, 91),black) ;
+    padding: 20px;       
+}
+.box{
+    height: 600px;
+    width: 400px;
+    border: 1px solid black;
+}
+.input{
+    border-bottom: 1px solid black;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+input{
+    width: 260px;
+    padding:10px 10px 10px 10px ;
+}
+button{
+    padding: 10px 10px;
+}
+.contains {
+    height: 518px;
+    overflow-y: auto;     /* only vertical scroll */
+    overflow-x: hidden;   /* horizontal scroll hide */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 20px;
+}
+.contains::-webkit-scrollbar {
+    width: 0px;
+}
+
+.contains div{
+    width: 350px;
+    display: flex;
+    border: 1px solid black;
+    padding: 5px;
+    justify-content: space-between;
+}
