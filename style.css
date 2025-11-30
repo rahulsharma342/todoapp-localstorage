@@ -7,6 +7,18 @@ html,body{
     height: 100%;
     width: 100%;
 }
+@property --rotate{
+    syntax: "<angle>";
+    initial-value:0deg;
+    inherits: false;
+}
+@keyframes anime {
+    from{
+        --rotate:0deg;
+    }to{
+        --rotate:360deg;
+    }
+}
 #main{
     height: 100%;
     width: 100%;
@@ -16,10 +28,15 @@ html,body{
     background: radial-gradient(at 10% 10%,rgb(32, 107, 91),black) ;
     padding: 20px;       
 }
+
 .box{
     height: 600px;
     width: 400px;
-    border: 1px solid black;
+    border: 5px solid transparent;
+    background:linear-gradient(rgb(7, 122, 51)) padding-box,
+    conic-gradient(from var(--rotate),rgb(15, 178, 228),green) border-box;
+    animation: anime 10s linear infinite;
+    box-shadow: 0 0 20px rgb(14, 222, 230);
 }
 .input{
     border-bottom: 1px solid black;
